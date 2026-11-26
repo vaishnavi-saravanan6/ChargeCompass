@@ -1,0 +1,37 @@
+{
+  "scooter_a": {
+    "vehicle_type": "scooter_a",
+    "display_name": "Standard Electric Scooter",
+    "battery_capacity_kwh": 3.0,
+    "efficiency_wh_per_km": 35,
+    "nominal_range_km": 85.7
+  },
+  "scooter_b": {
+    "vehicle_type": "scooter_b",
+    "display_name": "Long-Range Electric Scooter",
+    "battery_capacity_kwh": 4.5,
+    "efficiency_wh_per_km": 30,
+    "nominal_range_km": 150.0
+  },
+  "ather_450x": {
+    "vehicle_type": "ather_450x",
+    "display_name": "Ather 450X Style",
+    "battery_capacity_kwh": 3.7,
+    "efficiency_wh_per_km": 33,
+    "nominal_range_km": 112.1
+  },
+  "ola_s1_pro": {
+    "vehicle_type": "ola_s1_pro",
+    "display_name": "Ola S1 Pro Style",
+    "battery_capacity_kwh": 4.0,
+    "efficiency_wh_per_km": 31,
+    "nominal_range_km": 129.0
+  },
+  "tvs_iqube": {
+    "vehicle_type": "tvs_iqube",
+    "display_name": "TVS iQube ST Style",
+    "battery_capacity_kwh": 5.1,
+    "efficiency_wh_per_km": 35,
+    "nominal_range_km": 145.7
+  }
+}
